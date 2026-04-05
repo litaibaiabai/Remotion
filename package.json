@@ -1,0 +1,26 @@
+{
+  "name": "remotion-video-generator",
+  "version": "1.0.0",
+  "description": "Generate videos with subtitles using Remotion",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render": "node scripts/render.js",
+    "render-s1": "npx remotion render src/index.tsx S1 output/S1.mp4",
+    "render-s2": "npx remotion render src/index.tsx S2 output/S2.mp4",
+    "render-all": "node scripts/render-all.js",
+    "build": "npx remotion lambda sites create"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.424",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
